@@ -62,3 +62,4 @@ Set your root folder and font storage path before you add anything. I moved mine
 Fontbase and Fontbase Portable are products of their respective vendor. This page is an independent write-up based on one user's experience and is not published by the software maker. Folder paths and panel names may differ between releases.
 
 <!-- m:db5b482417 -->
+
